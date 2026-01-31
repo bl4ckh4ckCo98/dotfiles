@@ -1,0 +1,4 @@
+~/.dotfiles/
+├── .bashrc
+├── .vimrc
+└── install.sh
